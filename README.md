@@ -17,7 +17,7 @@ a dependency search text field package for flutter
 
 
 ```cmd
-text_search_field: ^1.1.1
+text_search_field: ^1.2.0
 ```
 
 2) call below given command
