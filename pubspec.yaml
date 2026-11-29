@@ -4,7 +4,7 @@ version: 1.2.0
 homepage: https://github.com/presswink/text_search_field
 
 environment:
-  sdk: ^3.6.0
+  sdk: ^3.7.0
   flutter: ">=3.24.0"
 
 dependencies:
